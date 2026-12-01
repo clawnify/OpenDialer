@@ -9,6 +9,8 @@
 
 [![Deploy with Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/OpenDialer)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/cold-calling?utm_source=github&utm_medium=readme&utm_campaign=OpenDialer): working internal apps you add to your workspace and adapt to your business.
+
 A phone system for sales and support teams that runs in the browser. Customers call your number, hear your menu, and every available teammate's browser rings at once; the first to answer takes the call. Missed calls and voicemails land in a shared inbox until someone calls back. Reps also work lead lists with click-to-call and a local caller ID. Runs on your own Twilio account, so you pay carrier rates and nothing per seat. An open-source app template provided by [Clawnify.com](https://clawnify.com).
 
 Built with **React + Tailwind** on a **Hono API** and a **SQLite** database. Path-based routing, UUID keys, a dark mode that follows the OS, and a full OpenAPI surface so an agent can prepare lists, read the call log and work the inbox.
