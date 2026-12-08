@@ -105,7 +105,7 @@ export function App() {
             onClick={() => setNavCollapsed((v) => !v)}
             aria-label={navCollapsed ? "Expand sidebar" : "Collapse sidebar"}
             title={navCollapsed ? "Expand sidebar" : "Collapse sidebar"}
-            className="absolute right-2 top-3.5 z-10 hidden size-7 items-center justify-center rounded-sm text-muted-foreground hover:bg-black/[0.04] hover:text-foreground md:inline-flex"
+            className="absolute right-2 top-1.5 z-10 hidden size-7 items-center justify-center rounded-sm text-muted-foreground hover:bg-black/[0.04] hover:text-foreground md:inline-flex"
           >
             <PanelLeft size={16} />
           </button>
@@ -161,8 +161,8 @@ function ConfigBanner({ title, detail }: { title: string; detail: string }) {
 /** Shared page chrome: sticky toolbar with the title left and actions right. */
 export function Toolbar({ title, children }: { title: string; children?: React.ReactNode }) {
   return (
-    <div className="sticky top-0 z-10 flex min-h-14 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border bg-card px-6 py-2.5">
-      <h1 className="shrink-0 truncate text-[1.375rem] font-semibold tracking-[-0.01em]">{title}</h1>
+    <div className="sticky top-0 z-10 flex min-h-10 flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-border bg-card px-4 py-1">
+      <h1 className="shrink-0 truncate text-sm font-semibold">{title}</h1>
       <div className="flex flex-wrap items-center gap-2">{children}</div>
     </div>
   );
